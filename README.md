@@ -20,7 +20,7 @@
     :=#+*=-=-:-+++==#%@#**+=-:-*==*##+..       [36mStack.Cloud:[0m[90m ............ [0mAzure, Entra ID, M365
     -+#*=::-...===+-=#%***-+...+::=*#+-*       [36mStack.Servers:[0m[90m .......... [0mAzure Arc, Podman, Docker
      **#*+=++-=#**+=+#%#*#+*=-=#++*##*+%       [36mStack.AI:[0m[90m ............... [0mGlimmer 1.5, Qwen4:35B-A3B
-     ****#######*++*+#%####*##%%%####*=        [36mStack.Inference:[0m[90m ........ [0mllama.cpp
+     ****#######*++*+#%####*##%%%####*=        [36mStack.Inference:[0m[90m ........ [0mllama.cpp, Basalt
       **#########*-==*##**%#######%#%+         [36mStack.Network:[0m[90m .......... [0mTailscale, Caddy, Cloudflare
        ***#######==++%@#+*#######%###=         [36mStack.Media:[0m[90m ............ [0mJellyfin, library automation
        *########+=*::=#=-+*#####%%###          [36mHobbies.Software:[0m[90m ....... [0mGame servers, self-hosting
